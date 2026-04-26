@@ -34,7 +34,7 @@ I am uploading this project with good intentions to help anyone interested.
 ## **Models**
 
 - The *models* folder contains all the used models  
-- Includes the final trained model: **`hybrid_model.h5`**
+- Includes the final trained model: **`hybrid_model.h5`** *(could not include in git hub due to size restriction, contact me for the model)*
 
 ---
 
